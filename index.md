@@ -5,6 +5,6 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am an Environmental Engineering student at Cornell University with a strong interest in sustainable energy and engineering design. I am particularly interested in improving the efficiency and sustainability of energy systems while reducing their environmental impacts.
+
+I hope to pursue opportunities that allow me to apply my engineering knowledge to real-world challenges, develop innovative solutions, and contribute to a more sustainable future.
