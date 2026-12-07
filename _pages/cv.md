@@ -11,50 +11,51 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
-
----
+I am an Environmental Engineering student at Cornell University interested in sustainable energy, engineering design, and improving the environmental efficiency of energy systems. I am seeking opportunities to apply my engineering knowledge to real-world environmental and energy challenges.
 
 ## Education
-- **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
 
----
+- **Cornell University**
+  
+  Bachelor of Science in Environmental Engineering (in progress)
 
-## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+  College of Engineering
 
----
+## Technical Skills
 
-## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- Thermodynamic analysis
+- Environmental engineering analysis
+- Engineering problem-solving
+- Energy system evaluation
+- Technical report writing
+- Data analysis and interpretation
 
----
+## Leadership Experience
 
-## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+### Cornell University Army ROTC
 
----
+- Squad Leader
+- Color Guard Instructor
+- Leadership development, teamwork, communication, and organizational management
 
-## Achievements & Certifications
-- Certification, issuing organization, year  
+## Engineering Projects
 
----
+### Automobile Air-Conditioning System Redesign
 
-## Extracurricular Activities
-- Member of a club or project team  
+Evaluated the thermodynamic performance of R-134a and R-1234yf refrigerants and assessed the engineering modifications required to convert an automobile air-conditioning system.
 
----
+### Climate Change and Lake Ontario
 
-## References
-Available upon request.
+Investigated the relationship between rising water temperatures, harmful algal blooms, dissolved oxygen depletion, and aquatic ecosystems.
 
+### Ergonomic Design Analysis
+
+Evaluated ergonomic concerns in university residential environments and proposed design improvements.
+
+## Professional Interests
+
+- Sustainable energy
+- Renewable energy systems
+- Environmental conservation
+- Engineering design
+- Energy efficiency

@@ -1,7 +1,8 @@
+---
 title: Automobile Air-Conditioning System Redesign
 description: Thermodynamic comparison of R-134a and R-1234yf.
 technologies: [Thermodynamics, Refrigeration, Engineering Design]
-image: /assets/images/refrigeration-cycle.png
+image: /assets/images/refrigeration-cycle.jpg
 imagealt: Diagram of a vapor-compression refrigeration cycle
 featured: true
 ---
@@ -527,7 +528,7 @@ and overall energy efficiency.
 
 These performance characteristics are compared with
 the original R-134a system in Part D to determine the
-necessary engineering design modifications.
+necessary engineering design modifications.bundle exec jekyll serve
 
 ## Part D: Engineering Evaluation
 
